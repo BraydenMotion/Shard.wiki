@@ -90,7 +90,7 @@ public class ExampleCommand extends SimpleCommand {
     @Override
     public void execute(CommandSender sender, List<String> args) {
 
-        boolean pageRequested = args.isEmpty();
+        boolean pageRequested = !args.isEmpty();
         int page = pageRequested ? Integer.parseInt(args.get(0)) : 0;
 
         sender.sendMessage(String.format("You %s request a specific page", pageRequested ? "did" : "didn't"));
